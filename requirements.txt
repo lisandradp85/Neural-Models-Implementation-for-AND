@@ -1,0 +1,9 @@
+pandas
+gensim
+scipy
+scikit-learn
+Levenshtein
+nltk
+tensorflow[and-cuda]
+matplotlib
+numpy
